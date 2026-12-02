@@ -45,6 +45,11 @@ Switch to drawing mode from design mode
 . 
 
 .
+
+.
+
+.
+
 <img width="992" height="708" alt="image" src="https://github.com/user-attachments/assets/65792d03-04b9-4510-805a-8a9add60cd81" />
 
 ## RESULT:
